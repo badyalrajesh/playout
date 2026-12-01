@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: playout-web-service
+  namespace: playout
+spec:
+  type: ClusterIP
+  selector:
+    app: playout-web
+  ports:
+    - port: 80
+      targetPort: 80
+      protocol: TCP
