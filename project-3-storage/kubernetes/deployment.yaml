@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: playout-web
+  namespace: playout
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: playout-web
+  template:
+    metadata:
+      labels:
+        app: playout-web
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:stable
+          ports:
+            - containerPort: 80
+          volumeMounts:
+            - name: media-storage
+              mountPath: /usr/share/nginx/html/media
+      volumes:
+        - name: media-storage
+          persistentVolumeClaim:
+            claimName: playout-media-pvc
