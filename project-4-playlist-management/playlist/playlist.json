@@ -1,0 +1,23 @@
+{
+  "playlist_name": "Main Channel Playlist",
+  "channel": "channel-1",
+  "description": "Initial test playlist for the Playout project",
+  "items": [
+    {
+      "id": 1,
+      "title": "Sample Video 1",
+      "file": "/media/sample-video-1.mp4",
+      "duration_seconds": 60,
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "title": "Sample Video 2",
+      "file": "/media/sample-video-2.mp4",
+      "duration_seconds": 90,
+      "order": 2,
+      "enabled": true
+    }
+  ]
+}
